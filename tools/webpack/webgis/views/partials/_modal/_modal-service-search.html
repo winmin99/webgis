@@ -1,0 +1,86 @@
+<div class="modal fade fullscreen-modal" id="modal-service-search" tabindex="-1" role="dialog">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header py-2">
+        <h5 class="modal-title" id="modalSearchLabel">
+          <i class="fas fa-search me-2"></i>민원 검색
+        </h5>
+
+        <!-- 축소 버튼 우측 정렬 -->
+        <div class="d-flex align-items-center ms-auto">
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <i class="ki ki-close"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div id="container-search" style="padding: 15px;">
+          <div class="card card-custom" id="card_search_map">
+            <div class="card-body ribbon ribbon-bottom p-0 parent" id="card_body_search_map">
+              <div class="ribbon-target bg-white">
+                <a href="javascript:;" class="btn btn-sm btn-outline-info border-0 font-weight-bolder" id="kt_datatable_search">
+                  <span class="label label-inline label-danger font-weight-bolder mr-2" hidden></span>
+                  <i class="fas fa-search"></i> 검색
+                </a>
+                <button type="button" id="infowBtn" class="btn btn-sm btn-outline-primary border-0 font-weight-bolder ml-1" title="축소">
+                  <i class="fas fa-calendar"></i>정보
+                </button>
+                <a href="javascript:;" class="btn btn-sm btn-outline-danger border-0 font-weight-bolder ml-1" id="kt_datatable_clear">
+                  <i class="fas fa-times"></i> 초기화
+                </a>
+                <button type="button" id="toggleModalSizeBtn" class="btn btn-sm btn-outline-primary border-0 font-weight-bolder ml-1" title="축소">
+                  <i class="fas fa-sort"></i>축소
+                </button>
+                <div class="dropdown dropdown-inline dropleft ml-1">
+                  <a href="#" class="btn btn-sm btn-outline-primary border-0 font-weight-bolder" data-toggle="dropdown" data-offset="0,3">
+                    <i class="flaticon-download-1"></i> 출력
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-sm-right border border-primary">
+                    <ul class="navi">
+                      <li class="navi-item">
+                        <a class="navi-link active" href="javascript:;" id="kt_datatable_print">
+                          <span class="navi-icon"><i class="flaticon2-printer text-primary"></i></span>
+                          <span class="navi-text">인쇄</span>
+                        </a>
+                      </li>
+                      <li class="navi-item">
+                        <a class="navi-link" href="javascript:;" id="kt_datatable_excel">
+                          <span class="navi-icon"><i class="flaticon2-file text-success"></i></span>
+                          <span class="navi-text">엑셀 저장</span>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div> <!-- /.ribbon-target -->
+            </div> <!-- /.card-body.ribbon -->
+
+            <div class="card-body p-0">
+              <!-- Datatable -->
+              <table class="table bg-white" id="kt_datatable">
+                <thead class="thead-color">
+                <tr>
+                  <th></th>
+                  <th>번호</th>
+                  <th>접수자</th>
+                  <th>일자</th>
+                  <th>민원인</th>
+                  <th>연락처</th>
+                  <th>지번 주소</th>
+                  <th>도로명 주소</th>
+                  <th>접수내용</th>
+                  <th>진행상태</th>
+                  <th>대행업체</th>
+                  <th>민원상세</th>
+                  <th></th>
+                </tr>
+                </thead>
+              </table>
+            </div> <!-- /.card-body -->
+          </div> <!-- /.card -->
+        </div> <!-- /#container-search -->
+      </div> <!-- /.modal-body -->
+    </div> <!-- /.modal-content -->
+  </div> <!-- /.modal-dialog -->
+</div>

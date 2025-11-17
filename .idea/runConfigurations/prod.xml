@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="prod" type="js.build_tools.npm" nameIsGenerated="true">
+    <package-json value="$PROJECT_DIR$/tools/package.json" />
+    <command value="run" />
+    <scripts>
+      <script value="prod" />
+    </scripts>
+    <node-interpreter value="project" />
+    <package-manager value="C:\Dev\webgis3\programs\web\tools\.yarn\releases\yarn-3.6.1.cjs" />
+    <envs />
+    <method v="2" />
+  </configuration>
+</component>

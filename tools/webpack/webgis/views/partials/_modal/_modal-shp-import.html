@@ -1,0 +1,14 @@
+<div id="shapefile-modal" class="modal">
+        <div class="modal-contents">
+            <div class="modal-header">
+                <h2>SHAPE 파일 불러오기</h2>
+                <span class="close-button" aria-label="모달 닫기">×</span>
+            </div>
+            <form id="shapefile-form" enctype="multipart/form-data">
+                <p>SHP, SHX, DBF 파일을 모두 선택하여 업로드하세요.</p>
+                <input type="file" id="shape-file-input" name="fileupload" multiple accept=".shp,.dbf,.shx,.prj" required>
+                <div class="upload-progress" id="upload-progress">업로드 중...</div>
+                <button type="submit" id="upload-button">업로드</button>
+            </form>
+        </div>
+    </div>
